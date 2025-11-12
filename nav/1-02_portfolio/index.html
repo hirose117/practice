@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ポートフォリオ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">🎨My PortFolio</a>
+                <!-- ハンバーガーメニュー -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <!-- ヘッダー -->
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#profile">プロフィール</a>
+                        </li>
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link" aria-current="page" href="#work">作品</a>
+                            </li>
+                        </ul>
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link" aria-current="page" href="#inquiry">お問い合わせ</a>
+                            </li>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container" style="margin-top: 80px;">
+        <div class="border border-dark rounded p-2">
+            <h2 id="profile">🤵🏿プロフィール</h2>
+            <p>こんにちは！私はWebデザインと教育コンテンツ制作を得意とするクリエイターです。Bootstrapを使ったUI設計や、分かりやすい教材づくりに情熱を注いでいます。</p>
+            <ul>
+                <li>得意分野：HTML/CSS,Bootstrao,Markdown</li>
+                <li>趣味：イラスト制作、謎解きイベントの企画</li>
+            </ul>
+        </div>
+        <div class="mt-5">
+            <h2 id="work">🖼️作品紹介</h2>
+            <!-- カードを横並びにするために1つのrowにまとめる -->
+            <div class="row mt-3">
+                <div class="col-md-4 mb-3">
+                    <div class="card h-100">
+                        <img src="img/320x240.png" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">作品タイトル①</h5>
+                            <p class="card-text">
+                                作品タイトル①の内容が入ります。作品タイトル①の内容が入ります。作品タイトル①の内容が入ります。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="card h-100">
+                        <img src="img/320x240.png" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">作品タイトル②</h5>
+                            <p class="card-text">
+                                作品タイトル②の内容が入ります。作品タイトル②の内容が入ります。作品タイトル②の内容が入ります。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="mt-5">
+            <h2 id="inquiry">📬お問い合わせ</h2>
+            <!-- フォーム -->
+            <form action="">
+                <div class="mt-2">
+                    <label for="">お名前</label>
+                    <div class="">
+                        <input type="text" class="form-control" />
+                    </div>
+                </div>
+                <div class="mt-3">
+                    <label for="">メールアドレス</label>
+                    <div class="">
+                        <input type="email" class="form-control" />
+                    </div>
+                </div>
+                <div class="mt-3">
+                    <label for="">お問い合わせ内容</label>
+                    <div class="">
+                        <textarea class="form-control" rows="5"></textarea>
+                    </div>
+                </div>
+                <div class="mb-5">
+                    <button type="submit" class="btn btn-primary mt-3">送信する</button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
